@@ -1,0 +1,16 @@
+{
+  "name": "large-scale-csv-export",
+  "version": "1.0.0",
+  "description": "Large scale CSV export service with async streaming and progress tracking",
+  "main": "app/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app/server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.25.2",
+    "pg": "^8.11.3",
+    "uuid": "^9.0.1",
+    "dotenv": "^16.3.1"
+  }
+}
